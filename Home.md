@@ -2,7 +2,6 @@ Built using MVVM. Used Mapkit, clicking Open Apple/Google Maps or Wikipedia open
 
 
 
-https://user-images.githubusercontent.com/113336356/218055203-10afa24b-77b8-4c00-be74-75d385c1d0d7.mp4
 
 <img src="https://user-images.githubusercontent.com/113336356/218052189-fcc767d9-78de-487f-bcdf-67685d117684.png" width="300">
 <img src="https://user-images.githubusercontent.com/113336356/218052287-bf58a108-f4e7-4338-b453-8a5589848e02.png" width="300">
